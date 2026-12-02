@@ -1,0 +1,5 @@
+.ride-page { display: grid; grid-template-columns: 1fr 1.2fr; align-items: center; gap: 7%; }
+.ride-page p:not(.eyebrow) { color: var(--muted); max-width: 54ch; }
+.ride-page img { width: 100%; height: auto; }
+.ride-page .solid-button { margin-top: .75rem; }
+@media (max-width: 760px) { .ride-page { grid-template-columns: 1fr; gap: 2rem; } }

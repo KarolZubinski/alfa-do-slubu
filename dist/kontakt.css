@@ -1,0 +1,4 @@
+.contact-page { max-width: 52rem; text-align: center; }
+.contact-page .eyebrow { justify-content: center; }
+.contact-page p:not(.eyebrow) { max-width: 48ch; margin: 1.6rem auto; color: var(--muted); }
+.contact-page .test-contact { font-size: .875rem; }

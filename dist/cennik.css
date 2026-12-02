@@ -1,0 +1,15 @@
+.price-page { display: grid; grid-template-columns: 1fr .95fr; align-items: center; gap: clamp(2rem, 7vw, 8rem); max-width: 1200px; }
+.price-heading > p:not(.eyebrow) { color: var(--muted); max-width: 42ch; margin: 1.4rem 0; }
+.price-heading img { width: 100%; height: auto; }
+.rate-card { padding: clamp(1.5rem, 4vw, 4rem); background: var(--forest); color: var(--paper); }
+.rate-card h2 { font-size: clamp(1.9rem, 3vw, 3rem); }
+.price { margin: 1rem 0 1.7rem; color: var(--gold); font: 400 clamp(3.5rem, 6vw, 6.3rem)/1.1 var(--serif); letter-spacing: -.05em; }
+.price span { font-size: .55em; }
+.rate-card dl { margin: 0 0 2rem; }
+.rate-card dl div { display: grid; grid-template-columns: 5rem 1fr; gap: .75rem; border-top: 1px solid #53675b; padding: .75rem 0; }
+.rate-card dt { color: #dec99c; }
+.rate-card dd { margin: 0; }
+@media (max-width: 720px) {
+  .price-page { grid-template-columns: 1fr; gap: 1.5rem; }
+  .price-heading img { display: none; }
+}

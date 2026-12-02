@@ -1,0 +1,4 @@
+.car-page { display: grid; grid-template-columns: 2fr 3fr; align-items: center; gap: 6%; }
+.car-page img { width: 100%; height: auto; }
+.car-page p:not(.eyebrow) { color: var(--muted); margin-block: 1.5rem; }
+@media (max-width: 760px) { .car-page { grid-template-columns: 1fr; gap: 2rem; } }

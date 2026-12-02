@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14332a">
+  <meta name="description" content="Cztery fotografie zielonego Stelvio Quadrifoglio.">
+  <title>Galeria | Alfą do ślubu</title>
+  <link rel="icon" type="image/svg+xml" href="koniczyna.svg">
+  <link rel="stylesheet" href="styl.css">
+  <link rel="stylesheet" href="galeria.css">
+  <script defer src="strona.js"></script>
+</head>
+<body id="gora">
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header>
+    <div class="bar container">
+      <a class="brand" href="index.html" aria-label="Alfą do ślubu, strona główna"><img src="koniczyna.svg" width="32" height="32" alt="">Alfą do ślubu</a>
+      <nav aria-label="Menu główne">
+        <a href="samochod.html">Samochód</a>
+        <a href="galeria.html" aria-current="page">Galeria</a>
+        <a href="przejazd.html">Przejazd ślubny</a>
+        <a href="cennik.html">Cennik</a>
+      </nav>
+      <a class="top-contact" href="kontakt.html">Zapytaj o termin</a>
+    </div>
+  </header>
+  <main id="tresc">
+    <section class="gallery container section">
+      <div class="section-top">
+        <div><p class="eyebrow"><span></span> Galeria</p>
+        <h1>Stelvio w <em>obiektywie</em></h1></div>
+        <button class="text-button" id="all-photos" hidden>Powiększ zdjęcia</button>
+      </div>
+      <div class="gallery-grid album">
+        <figure><a id="zdjecie-1" href="zdjecia/alfa.jpg" data-photo="0"><img src="zdjecia/alfa.jpg" width="1920" height="1280" alt="Zielone Stelvio z profilu, z przodem zwróconym w prawo"></a><figcaption>Sylwetka Stelvio</figcaption></figure>
+        <figure><a href="zdjecia/alfa2.jpg" id="zdjecie-2" data-photo="1"><img src="zdjecia/alfa2.jpg" alt="Zielone Stelvio z góry na górskiej drodze" width="1920" height="1280"></a><figcaption>Na przełęczy</figcaption></figure>
+        <figure><a href="zdjecia/alfa4.jpg" id="zdjecie-3" data-photo="2"><img src="zdjecia/alfa4.jpg" alt="Przód Alfy Romeo i charakterystyczny trójkątny grill na tle gór" width="1920" height="1280"></a><figcaption>Spojrzenie z przodu</figcaption></figure>
+        <figure><a href="zdjecia/alfa3.jpg" id="zdjecie-4" data-photo="3"><img src="zdjecia/alfa3.jpg" alt="Tył zielonej Alfy na krętej drodze wśród szczytów" width="1920" height="1280"></a><figcaption>W drodze</figcaption></figure>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><a class="brand" href="index.html"><img src="koniczyna.svg" width="27" height="27" alt="">Alfą do ślubu</a><a href="#gora">Wróć na górę</a></div></footer>
+  <dialog id="viewer" aria-label="Galeria zdjęć"><div class="viewer-content"><button class="close" type="button" aria-label="Zamknij galerię">×</button><img id="large-photo" alt=""><div class="viewer-controls"><button id="prev" type="button">Poprzednie</button><span id="photo-status" aria-live="polite"></span><button id="next" type="button">Następne</button></div></div></dialog>
+</body>
+</html>

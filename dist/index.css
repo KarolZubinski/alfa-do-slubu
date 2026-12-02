@@ -1,0 +1,32 @@
+.hero { background: var(--forest); color: var(--paper); display: grid; grid-template-columns: 41% 59%; }
+.hero-copy { align-self: center; padding: clamp(3rem, 5vw, 6rem) 2rem clamp(3rem, 5vw, 6rem) max(6vw, calc((100vw - 1440px) / 2)); }
+.hero .eyebrow { color: #dec99c; }
+.intro { margin: 1.5rem 0 1.8rem; color: #e0e6dc; max-width: 34ch; }
+.hero-photo { position: relative; min-height: clamp(450px, 36vw, 610px); overflow: hidden; }
+.hero-photo > img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: center 54%; }
+.hero-photo::after { content: ""; position: absolute; inset: 63% 0 0; background: linear-gradient(transparent, #0d191b77); pointer-events: none; }
+.hero-photo figcaption { position: absolute; z-index: 1; bottom: 1.3rem; right: 2rem; color: white; text-transform: uppercase; letter-spacing: .14em; font-size: .76rem; font-weight: 600; display: flex; align-items: center; gap: .55rem; }
+.model-mark { width: 1.4rem; height: .58rem; background: linear-gradient(to right,#43835e 33%,#f6f7ee 33% 66%,#b75345 66%); transform: skew(-16deg); }
+.journey { background: #e8ece2; padding-block: clamp(3rem, 5vw, 6rem); }
+.journey-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 7%; }
+.journey-inner p:not(.eyebrow) { margin: 0; }
+.hero h1 em { display: block; color: var(--gold); }
+.journey .text-button { display: inline-block; margin-top: 1rem; }
+@media (min-width: 1800px) { .hero { grid-template-columns: calc((100vw - 1440px) / 2 + 565px) 1fr; } }
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 45% 55%; }
+  .hero-copy { padding: 2rem 1.3rem 2rem 6vw; }
+  .hero-photo { min-height: 380px; }
+  .hero-photo > img { object-fit: contain; background: #293d42; }
+}
+@media (max-width: 620px) {
+  .hero, .journey-inner { grid-template-columns: 1fr; }
+  .hero-copy { padding: 2.45rem 5.5%; }
+  .hero h1 { font-size: clamp(3.4rem, 12vw, 4.6rem); }
+  .hero h1 em { display: inline; }
+  .intro { max-width: 42ch; margin: 1rem 0 1.3rem; }
+  .hero-photo { min-height: 0; aspect-ratio: 1.75; }
+  .hero-photo > img { object-fit: cover; }
+  .hero-photo figcaption { right: 5.5%; bottom: .7rem; }
+  .journey-inner { gap: 1.6rem; }
+}

@@ -1,0 +1,15 @@
+dialog { padding: 0; width: min(94vw, 1100px); max-width: 94vw; border: none; color: white; background: #10251f; }
+dialog::backdrop { background: #07140fed; }
+body:has(dialog[open]) { overflow: hidden; }
+.viewer-content { position: relative; }
+#large-photo { margin: auto; width: 100%; max-height: 77vh; object-fit: contain; }
+.viewer-controls { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .75rem; text-align: center; }
+.viewer-controls button, .close { background: #153329; border: 1px solid #7f9488; color: white; padding: .5rem 1rem; }
+.close { position: absolute; top: .65rem; right: .65rem; font-size: 1.7rem; width: 44px; height: 44px; padding: 0; line-height: 1; }
+.album { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.25rem; }
+.album a:target { outline: 2px solid var(--forest); outline-offset: 3px; }
+@media (max-width: 620px) {
+  .album { grid-template-columns: 1fr; }
+  .viewer-controls { font-size: .875rem; }
+  .viewer-controls button { padding: .55rem .65rem; }
+}

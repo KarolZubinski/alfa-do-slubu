@@ -29,6 +29,8 @@ if (typeof viewer.showModal === "function") {
     });
   });
   showAll.hidden = false;
+  const linkedPhoto = photos.findIndex(link => "#" + link.id === location.hash);
+  if (linkedPhoto >= 0) openViewer(linkedPhoto);
   showAll.addEventListener("click", () => openViewer(0));
   viewer.querySelector(".close").addEventListener("click", () => viewer.close());
   document.querySelector("#prev").addEventListener("click", () => showPhoto(current - 1));
